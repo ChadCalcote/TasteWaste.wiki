@@ -3,7 +3,7 @@
 _COVID-19 has minimized our dining experiences to mostly takeout service only. With that, means more of those to go boxes going into your trash. What are your favorite restaurants doing to reduce waste and help the planet? Our application dives into this question by rating restaurants' sustainability practices while offering solutions._
 
 ## [MVP Feature List] 
-- [MVP-Feature-List](https://github.com/ChadCalcote/TasteWaste/wiki/MVP-Features-List)
+- [MVP-Feature-List](https://github.com/ChadCalcote/TasteWaste/wiki/MVP-Feature-List)
 
 - List of features needed for the minimum viable product, MVP
 
@@ -34,7 +34,7 @@ accessing the database from the backend
 - React Components used within project
 
 
-[MVP Feature List]: ./MVP-Features-List
+[MVP Feature List]: ./MVP-Feature-List
 
 [User Stories and Acceptance Criteria]: ./User-Stories-and-Acceptance-Criteria
 
