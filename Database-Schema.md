@@ -58,7 +58,7 @@
 - `user_id` references `Users` table as a `foreign key`
 - `restaurant_id` references `Restaurants` table as a `foreign key`
 - SQLAlchemy `Users` `relationship`
-- SQLAlchemy `Restaurants``relationship`
+- SQLAlchemy `Restaurants` `relationship`
 
 ## `Visual Representation of Schema`
 ![Database schema visual]
