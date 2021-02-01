@@ -52,6 +52,7 @@
 | `napkins`         | boolean   | defaultValue=false             |
 | `cups`         | boolean   | defaultValue=false             |
 | `bowls`         | boolean   | defaultValue=false             |
+| `straws`         | boolean   | defaultValue=false             |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
