@@ -29,7 +29,7 @@
 | `address`               | string(50)    | not null                       |
 | `city`               | string(50)    | not null                       |
 | `state`              | string(30)    | not null                       |
-| `zip_code`           | integer   |                        |
+| `zip_code`           | string(10)   |                        |
 | `long`           | float(10,6)   | not null                       |
 | `lat`           | float(10,6   | not null                       |
 | `created_at`         | datetime  | not null                       |
