@@ -30,8 +30,8 @@
 | `city`               | string(50)    | not null                       |
 | `state`              | string(30)    | not null                       |
 | `zip_code`           | integer   |                        |
-| `long`           | integer   | not null                       |
-| `lat`           | integer   | not null                       |
+| `long`           | float(10,6)   | not null                       |
+| `lat`           | float(10,6   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
