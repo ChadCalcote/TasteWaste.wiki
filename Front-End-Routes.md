@@ -28,6 +28,10 @@ Navigation bar, search bar (future feature), landing page
 
 City Page
 
+Authentication not required to access
+
+Navigation bar, search bar (future feature), city page, restaurant cards from city, map, community impact
+
 ### API Routes Used
 
 - [`GET /api/restaurants/:city/`](./API-Documentation#retrieve-all-restaurants-of-a-single-city)
@@ -36,14 +40,13 @@ City Page
 
 Restaurants Page
 
+Authentication not required to access
+
+Navigation bar, search bar (future feature), restaurants page, review feed, links(call, order, directions, add review), overall score, address
 
 ### API Routes Used
 
 - [`GET /api/restaurants/:id/`](./API-Documentation#retrieve-a-single-restaurant)
-
-## `/restaurants/:id`
-
-
 
 ### API Routes Used
 
@@ -51,32 +54,21 @@ Restaurants Page
 
 ## `/create-review`
 
-Navigation bar, Create Review form
+Review Form Page
+
+Navigation bar, Create Review Form
 
 ### API Routes Used
 
 - [`POST /api/reviews/create]
 
-## `/events/:id`
+## `/restaurants/:id/reviews`
 
-Navigation bar, details for specified event, Event Edit form, Event
-Delete button, RSVP button, Comments Section, Add/Edit Comment Field
-
-### API Routes Used
-
-- [`GET /api/events/:id`](./API-Documentation#retrieve-a-single-event)
-- [`DELETE /api/events/:id`](./API-Documentation#delete-an-event)
-- [`PUT /api/events/:id`](./API-Documentation#edit-an-event)
-- [`POST /api/events/:id/rsvps`](./API-Documentation#rsvp-for-an-event)
-- [`DELETE /api/events/:id/rsvps`](./API-Documentation#remove-rsvp-for-an-event)
-- [`POST /api/events/:id/comments`](./API-Documentation#comment-on-an-event)
-- [`DELETE /api/events/:id/comments`](./API-Documentation#remove-comment-for-an-event)
-- [`PUT /api/events/:id/comments`](./API-Documentation#edit-comment-for-an-event)
-
-## `/create-event`
-
-Navigation bar, Create Event form
+Navigation bar, details for restaurant, create/edit/delete review option, reviews section
 
 ### API Routes Used
 
-- [`POST /api/groups/create]
+- [`GET /api/reviews/:id`](./API-Documentation#retrieve-a-single-review)
+- [`DELETE /api/reviews/:id`](./API-Documentation#delete-a-review)
+- [`PUT /api/reviews/:id`](./API-Documentation#edit-a-review)
+- [`POST /api/reviews`](./API-Documentation#create-a-review)
