@@ -1,4 +1,4 @@
-# Main Technologies planned for use in project.
+# Main Technologies planned to execute project
 
 - Javascript
 - Python
