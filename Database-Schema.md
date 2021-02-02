@@ -30,7 +30,6 @@
 | `city`               | string(50)    | not null                       |
 | `state`              | string(30)    | not null                       |
 | `zip_code`           | integer   |                        |
-
 | `long`           | integer   | not null                       |
 | `lat`           | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
