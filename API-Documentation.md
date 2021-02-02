@@ -418,8 +418,8 @@ Returns a [success message](#success-message) if successful, and returns an [err
   "id": 41,
   "name": "Joann's Fine Foods",
   "description": "Mod patio bar serving beer, wine, cocktails & punches along with burgers from adjacent food trailer.",
-  "photo": "https://lh5.googleusercontent.com/p/AF1QipMGcG9qu0sHZz1O7cDdaoUA_ngMv3nKAoorEhyD=w408-h348-k-no"
-  "address": "1224 South Congress Ave."
+  "photo": "https://lh5.googleusercontent.com/p/AF1QipMGcG9qu0sHZz1O7cDdaoUA_ngMv3nKAoorEhyD=w408-h348-k-no",
+  "address": "1224 South Congress Ave.",
   "city": "Austin",
   "state": "TX",
   "zip_code": 78704,
