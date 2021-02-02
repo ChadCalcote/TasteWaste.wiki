@@ -34,9 +34,9 @@ accessing the database from the backend
 - React Components used within project
 
 ## [Mockup Wireframes] 
-- [Mockup-Wireframes](https://github.com/ChadCalcote/TasteWaste/wiki/Mockup-Wireframes)
+- [Mockup Wireframes](https://github.com/ChadCalcote/TasteWaste/wiki/Mockup-Wireframes)
 
-- Wireframes for pages using Adobe XD
+- Wireframes for website pages using Adobe XD
 
 
 [MVP Feature List]: ./MVP-Feature-List
