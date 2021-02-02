@@ -25,6 +25,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `name`         | string(100)    | not null, unique               |
 | `description`        | text      | not null                       |
+| `address`               | string(50)    | not null                       |
 | `city`               | string(50)    | not null                       |
 | `state`              | string(30)    | not null                       |
 | `zip_code`           | integer   | not null                       |
