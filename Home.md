@@ -38,6 +38,11 @@ accessing the database from the backend
 
 - Wireframes for website pages using Adobe XD
 
+## [Planned Technologies] 
+- [Planned Technologies](https://github.com/ChadCalcote/TasteWaste/wiki/Planned-Technologies)
+
+- Wireframes for website pages using Adobe XD
+
 
 [MVP Feature List]: ./MVP-Feature-List
 
@@ -52,3 +57,5 @@ accessing the database from the backend
 [Components]: ./Components
 
 [Mockup Wireframes]: ./Mockup-Wireframes
+
+[Planned Technologies]: ./Planned-Technologies
