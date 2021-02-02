@@ -64,4 +64,5 @@
 - SQLAlchemy `Restaurants` `relationship`
 
 ## `Visual Representation of Schema`
-![Schema](file:///Users/chadcalcote/Documents/AppAcademy/Week20/TasteWaste/react-app/src/resources/db.png)
+![db](https://user-images.githubusercontent.com/65975008/106645235-50599c00-6549-11eb-8741-8b7b8cb38b66.png)
+
