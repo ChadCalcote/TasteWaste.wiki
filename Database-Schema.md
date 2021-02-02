@@ -7,7 +7,7 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string(40)    | not null, unique          |
 | `email`           | string(255)    | not null, unique          |
-| `photo`       | string(1000)    | not null          |
+| `photo`       | string(1000)    |          |
 | `zip_code`        | string(10)    | not null          |
 | `hashed_password` | string(255)    | not null                  |
 | `created_at`      | datetime  | not null                  |
@@ -25,11 +25,12 @@
 | `id`                 | integer   | not null, primary key          |
 | `name`         | string(100)    | not null, unique               |
 | `description`        | text      | not null                       |
+| `photo`       | string(1000)    |           |
 | `address`               | string(50)    | not null                       |
 | `city`               | string(50)    | not null                       |
 | `state`              | string(30)    | not null                       |
-| `zip_code`           | integer   | not null                       |
-| `photo`       | string(1000)    | not null          |
+| `zip_code`           | integer   |                        |
+
 | `long`           | integer   | not null                       |
 | `lat`           | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
