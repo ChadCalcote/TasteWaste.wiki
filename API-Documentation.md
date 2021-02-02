@@ -23,7 +23,7 @@ Endpoints for the `Users` resource:
 - [Unauthorized](#unauthorized) - `GET /api/auth/unauthorized`
 - [Retrieve All Users](#retrieve-all-users) - `GET /api/users`
 - [Retrieve Single User](#retrieve-single-user) - `GET /api/users/<int:id>`
-- [Retrieve User Reviews](#retrieve-user-groups) - `GET /api/users/<int:id/reviews>`
+- [Retrieve User Reviews](#retrieve-user-reviews) - `GET /api/users/<int:id/reviews>`
 
 ---
 
@@ -148,7 +148,7 @@ Returns a [user object](#user-object).
 
 ### Retrieve User Reviews
 
-_Returns groups specified by user id provided in URL_
+_Returns reviews specified by user id provided in URL_
 
 #### `GET /api/users/:id/reviews`
 
@@ -248,7 +248,7 @@ an [errors object](#errors-object) otherwise
 
 Endpoints for the `Reviews` resource:
 
-- `Events`
+- `Reviews`
   - [Retrieve All Reviews](#retrieve-all-reviews) - `GET /api/reviews`
   - [Retrieve a Single Review](#retrieve-a-single-review) - `GET /api/reviews/:id`
   - [Create a Review](#create-a-review) - `POST /api/reviews`
@@ -319,7 +319,7 @@ Returns the created [review object](#review-object) if successful, and returns a
 _Edits an existing review of that the current user created, **requires authentication with a_
 _cookie**_
 
-#### `PUT /api/events/:id`
+#### `PUT /api/reviews/:id`
 
 #### Path Parameters
 
@@ -347,7 +347,7 @@ Returns the edited [review object](#review-object) if successful, and returns an
 _Deletes an existing review of that the current user created, **requires authentication with a_
 _cookie**_
 
-#### `DELETE /api/events/:id`
+#### `DELETE /api/reviews/:id`
 
 #### Path Parameters
 
