@@ -64,4 +64,4 @@
 - SQLAlchemy `Restaurants` `relationship`
 
 ## `Visual Representation of Schema`
-![Database Schema Visual][react-app/src/resources/db.png]
+![Database Schema Visual]<img src="react-app/src/resources/db.png"/>
