@@ -29,7 +29,7 @@
 | `state`              | string(30)    | not null                       |
 | `zip_code`           | string(10)   |                        |
 | `long`           | float(10,6)   | not null                       |
-| `lat`           | float(10,6   | not null                       |
+| `lat`           | float(10,6)   | not null                       |
 
 - unique constraint on `name`
 - SQLAlchemy `Users` `relationship` via `Reviews` table
