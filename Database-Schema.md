@@ -50,8 +50,8 @@
 | `cups`         | boolean   | defaultValue=false             |
 | `bowls`         | boolean   | defaultValue=false             |
 | `straws`         | boolean   | defaultValue=false             |
-| `createdAt`       | datetime  | not null                       |
-| `updatedAt`       | datetime  | not null                       |
+| `created`       | datetime  | not null                       |
+| `updated`       | datetime  | not null                       |
 
 - `user_id` references `Users` table as a `foreign key`
 - `restaurant_id` references `Restaurants` table as a `foreign key`
