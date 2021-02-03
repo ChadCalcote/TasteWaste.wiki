@@ -10,8 +10,6 @@
 | `photo`       | string(1000)    |          |
 | `zip_code`        | string(10)    | not null          |
 | `hashed_password` | string(255)    | not null                  |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
 
 - unique constraint on `username`
 - unique constraint on `email`
@@ -32,8 +30,6 @@
 | `zip_code`           | string(10)   |                        |
 | `long`           | float(10,6)   | not null                       |
 | `lat`           | float(10,6   | not null                       |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
 
 - unique constraint on `name`
 - SQLAlchemy `Users` `relationship` via `Reviews` table
