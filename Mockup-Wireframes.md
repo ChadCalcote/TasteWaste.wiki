@@ -7,3 +7,5 @@
 ## `City Page`
 <img width="1188" alt="city" src="https://user-images.githubusercontent.com/65975008/106645521-b47c6000-6549-11eb-9103-7a3565b990b0.png">
 
+## `Restaurant Page`
+<img width="799" alt="restuarant" src="https://user-images.githubusercontent.com/65975008/106776864-b1dd4180-6601-11eb-8367-de5a8a7d2e29.png">
